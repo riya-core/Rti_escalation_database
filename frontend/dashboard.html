@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RTI Portal - Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html">Dashboard</a>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section>
+        <div class="toolbar">
+          <h2 id="welcome-user"></h2>
+          <button id="logout-btn" class="danger">Logout</button>
+        </div>
+
+        <article class="card">
+          <h3>File RTI Application</h3>
+          <form id="rti-form">
+            <label>Authority</label>
+            <select id="authority-id" required></select>
+            <label>Subject</label>
+            <textarea id="rti-subject" rows="4" required></textarea>
+            <button type="submit">Submit RTI</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h3>My RTI Applications</h3>
+          <button id="refresh-btn">Refresh</button>
+          <div id="application-list"></div>
+        </article>
+
+        <article class="card">
+          <h3>My Notifications</h3>
+          <div id="notification-list"></div>
+        </article>
+      </section>
+
+      <p id="message" class="message"></p>
+    </main>
+
+    <footer class="site-footer">
+      © 2026 RTI Tracking System | Ministry of Information
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

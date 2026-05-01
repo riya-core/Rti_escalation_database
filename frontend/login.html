@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RTI Portal - Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="login.html">Login</a>
+        <a class="nav-link" href="signup.html">Signup</a>
+      </div>
+    </nav>
+
+    <main class="container auth-container">
+      <article class="card auth-card">
+        <h2>Login</h2>
+        <form id="login-form">
+          <label>Email</label>
+          <input type="email" id="login-email" required />
+          <label>Password</label>
+          <input type="password" id="login-pass" maxlength="20" required />
+          <button type="submit">Login</button>
+        </form>
+        <p id="message" class="message"></p>
+        <p class="auth-helper">New user? <a href="signup.html">Create account</a></p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      © 2026 RTI Tracking System | Ministry of Information
+    </footer>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
