@@ -51,16 +51,4 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Note
 
 The `APPLICANT.pass` column is `VARCHAR(20)` in your schema, so this implementation stores password text matching that schema constraint to avoid changing your SQL design.
-
-## Upload to GitHub
-
-Run these commands from the project root:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: RTI DBMS project"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
 ```
